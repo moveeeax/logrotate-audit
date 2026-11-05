@@ -30,3 +30,7 @@ logrotate-audit --config /etc/logrotate.conf --logdir /var/log --format table --
 ## License
 
 MIT
+
+---
+
+Archived on 2026-11-05. The idea moved to [opsbox](https://github.com/moveeeax/opsbox/issues/5).
